@@ -11,7 +11,7 @@ The website of Azentrius: one page per project, in English and German, built wit
 
 ## Working on it
 
-Node.js 24 (`.nvmrc`; 22.22 or newer works).
+Node.js 24 (`.nvmrc`; 22.23.4 or newer works).
 
 ```sh
 npm ci
